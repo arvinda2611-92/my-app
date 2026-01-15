@@ -9,7 +9,7 @@ import Profile from './pages/Profile';
 
 import { Routes, Route } from 'react-router-dom';
 
-let name = "Arvindkumar"
+// let name = "Arvindkumar"
 function App() {
   return (
     <>
